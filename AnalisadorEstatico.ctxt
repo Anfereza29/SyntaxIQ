@@ -1,0 +1,13 @@
+#BlueJ class context
+comment0.target=AnalisadorEstatico
+comment1.params=
+comment1.target=AnalisadorEstatico()
+comment2.params=root
+comment2.target=void\ analyze(AST)
+comment3.params=condition
+comment3.target=void\ registerVariables(ConditionNode)
+comment4.params=rule
+comment4.target=void\ analyzeRule(RuleNode)
+comment5.params=condition
+comment5.target=void\ analyzeCondition(ConditionNode)
+numComments=6
